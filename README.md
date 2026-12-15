@@ -70,16 +70,14 @@ preference cookie is host-only with `Path=/`, so it can apply on both URLs.
 Authentication cookies remain on the API host. See the
 [cookie and browser storage policy](./COOKIE_POLICY.md) for names and safe scope.
 
-Static files are stored in `public/` and are served from the site root. For example, `public/assets/readme-3d-banner.png` is available at `/assets/readme-3d-banner.png`. GitHub profile links open the profile; visitors must click **Follow** on GitHub themselves while signed in. The dedicated Follow buttons also update an aggregate click counter; it does not detect or claim that a visitor followed.
+Static files are stored in `public/` and are served from the site root. For example, `public/assets/readme-3d-banner.png` is available at `/assets/readme-3d-banner.png`. GitHub profile links open external profiles; the site does not initiate account actions or track those actions.
 
 ## Installable app and offline use
 
 On supported browsers, choose **Install this app** in Settings or use the
 browser's **Add to Home Screen** option. After the first online visit, the
 service worker caches the app shell and static assets; previously opened pages
-can then load offline. Music selected in the player is stored privately in
-that site's IndexedDB on the current device. Browsers with the File System
-Access API use its audio picker; other browsers keep the standard file picker.
+can then load offline.
 Push notifications need a backend and are not enabled yet.
 
 ## API and database
@@ -333,19 +331,6 @@ adding badge images here does not claim or fabricate an achievement.
 - [ ] Database encryption at rest
 - [ ] Audit logging dashboard
 - [ ] Bug bounty program
-
----
-
-## 📊 Metrics
-
-<div align="center">
-
-<a href="https://github.com/simoouahbiGHALINOA">
-  <img src="public/assets/github-contribution-stats.svg" width="760" alt="Daily GitHub contribution activity for simoouahbiGHALINOA" />
-</a>
-
-</div>
-The chart is generated from GitHub's contribution calendar and refreshed daily.
 
 ---
 
