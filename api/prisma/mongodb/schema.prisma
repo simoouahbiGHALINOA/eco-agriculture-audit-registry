@@ -41,3 +41,20 @@ model ProtectedUserSession {
   @@index([expiresAt])
   @@map("protected_user_sessions")
 }
+
+// ECO-SYS repository-specific model for eco-agriculture-audit-registry.
+model EcosysAgricultureAuditRegistryAuditRecord {
+  id                 String   @id @default(auto()) @map("_id") @db.ObjectId
+  ecosystemProjectId String
+  actorKey            String
+  action              String
+  resourceType        String
+  resourceKey         String
+  outcome             String
+  details             Json?
+  occurredAt          DateTime
+  createdAt          DateTime @default(now())
+
+  @@index([ecosystemProjectId, occurredAt])
+  @@map("eco_agriculture_audit_registry_auditrecords")
+}
