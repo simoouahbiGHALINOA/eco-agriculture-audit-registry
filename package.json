@@ -1,5 +1,5 @@
 {
-  "name": "eco-agriculture-audit-registry",
+  "name": "@eco/agriculture-audit-registry",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
